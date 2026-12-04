@@ -1,6 +1,6 @@
 # Fechando o Campeonato
 
-Este projeto implementa em linguagem C um sistema de processamento e consolidação da classificação de um campeonato esportivo a partir de dados carregados de arquivos CSV. O programa lê os times e as partidas disputadas, calcula estatísticas e critérios de desempate sob demanda, ordena a classificação final, exibe a tabela formatada e o resumo do campeonato no terminal e grava o resultado em `classificacao.csv`.
+Este trabalho implementa em linguagem C um sistema de processamento e consolidação da classificação de um campeonato esportivo a partir de dados carregados de arquivos CSV. O programa lê os times e as partidas disputadas, calcula estatísticas e critérios de desempate sob demanda, ordena a classificação final, exibe a tabela formatada e o resumo do campeonato no terminal e grava o resultado em `classificacao.csv`.
 
 ## Integrantes
 
